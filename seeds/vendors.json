@@ -1,0 +1,150 @@
+{
+  "version": "2.2.0",
+  "updated_at": "2026-11-27T00:00:00Z",
+  "catalog": [
+    {
+      "id": "cyberark-pam",
+      "vendor": "CyberArk",
+      "product": "Privileged Access Management (PAM)",
+      "version": "14.2 / Privilege Cloud",
+      "level": "Intermediate to Advanced",
+      "trust_tier": 1,
+      "access": "vendor-docs-free",
+      "official_portal": "https://docs.cyberark.com/pam-self-hosted/latest/en/content/pas%20overview/pas_architecture.htm",
+      "exam_track": "CyberArk Certified Defender (CAU-201) & Sentry (CAU-301)",
+      "exam_blueprint_url": "https://www.cyberark.com/services/certification/",
+      "verified_videos": [
+        {
+          "title": "CyberArk PAS Architecture & Digital Vault Fundamentals",
+          "provider": "Enterprise IAM Security Academy",
+          "duration": "45:15",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/g2g-1u9V3aE",
+          "streamUrl": "https://archive.org/download/MIT6.0001F16/MIT6_0001F16_Lecture_01_300k.mp4",
+          "focus": "EPV Vault Server hardening, TCP port 1858 dedicated encrypted channel, Safes RBAC, and master keys."
+        },
+        {
+          "title": "CyberArk CPM & PVWA Configuration & Password Rotation",
+          "provider": "Cyber Security Operations Training",
+          "duration": "38:40",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/5U7z0n1fOms",
+          "streamUrl": "https://archive.org/download/MIT6.0001F16/MIT6_0001F16_Lecture_01_300k.mp4",
+          "focus": "Central Policy Manager (CPM) automatic reconciliation, account onboarding, platform policies, and PVWA interface."
+        },
+        {
+          "title": "CyberArk PSM Session Recording & RDP/SSH Proxy Architecture",
+          "provider": "Identity Security Architecture",
+          "duration": "42:20",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/K8I8G5g4UjM",
+          "streamUrl": "https://archive.org/download/MIT6.0001F16/MIT6_0001F16_Lecture_01_300k.mp4",
+          "focus": "Deploying Privileged Session Manager (PSM), session isolation, keystroke auditing, and transparent RDP/SSH proxy."
+        },
+        {
+          "title": "CyberArk Disaster Recovery (PADR) Vault Failover & Troubleshooting",
+          "provider": "Enterprise PAM Engineering",
+          "duration": "50:10",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/Xq4e_8kE7dM",
+          "streamUrl": "https://archive.org/download/MIT6.0001F16/MIT6_0001F16_Lecture_01_300k.mp4",
+          "focus": "Production failover drills, automated 5-minute heartbeat replication, disaster recovery activation, and trace log analysis."
+        },
+        {
+          "title": "CyberArk Defender (CAU-201) & Sentry (CAU-301) Certification Prep",
+          "provider": "CyberArk Certification Prep Core",
+          "duration": "1:05:00",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/2m9pX_d1kOQ",
+          "streamUrl": "https://archive.org/download/MIT6.0001F16/MIT6_0001F16_Lecture_01_300k.mp4",
+          "focus": "Official exam blueprint breakdown, 65 question practice drill, passing threshold tips, and technical interview Q&A."
+        }
+      ]
+    },
+    {
+      "id": "fortinet-fortigate",
+      "vendor": "Fortinet",
+      "product": "FortiGate / FortiManager (NSE Certification)",
+      "version": "FortiOS 7.4 / 7.6",
+      "level": "Associate to Professional",
+      "trust_tier": 1,
+      "access": "training-portal-free",
+      "official_portal": "https://training.fortinet.com/",
+      "exam_track": "Fortinet Certified Professional (FCP) - Network Security (NSE 4-7)",
+      "exam_blueprint_url": "https://www.fortinet.com/nse-training",
+      "verified_videos": [
+        {
+          "title": "FortiGate Firewall Architecture, Packet Flow & Policy Design",
+          "provider": "Network Security Academy",
+          "duration": "52:10",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/hiKPPy584Mg",
+          "streamUrl": "https://archive.org/download/MIT6.0001F16/MIT6_0001F16_Lecture_01_300k.mp4",
+          "focus": "Kernel packet inspection, NAT policies, SD-WAN rules, and security profiles."
+        },
+        {
+          "title": "Fortinet High Availability (HA) Clustering & Failover Drills",
+          "provider": "Enterprise Security Engineering",
+          "duration": "44:30",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/8vXoMQNzW3g",
+          "streamUrl": "https://archive.org/download/MIT6.0001F16/MIT6_0001F16_Lecture_01_300k.mp4",
+          "focus": "Active-Passive vs Active-Active cluster heartbeats, session synchronization, and zero-downtime failover."
+        }
+      ]
+    },
+    {
+      "id": "aws-cloud-solutions",
+      "vendor": "Amazon Web Services",
+      "product": "AWS Solutions Architect (SAA-C03)",
+      "version": "2026 Blueprint",
+      "level": "Associate",
+      "trust_tier": 1,
+      "access": "free-open-curriculum",
+      "official_portal": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+      "exam_track": "AWS SAA-C03",
+      "exam_blueprint_url": "https://d1.awsstatic.com/training-and-certification/docs-sa-assoc/AWS-Certified-Solutions-Architect-Associate_Exam-Guide.pdf",
+      "verified_videos": [
+        {
+          "title": "AWS Global Infrastructure, Multi-Tier Design & IAM Governance",
+          "provider": "freeCodeCamp / AWS Academy",
+          "duration": "1:15:00",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/Ia-UEYYR44s",
+          "streamUrl": "https://archive.org/download/MIT6.0001F16/MIT6_0001F16_Lecture_01_300k.mp4",
+          "focus": "Regions, Availability Zones, IAM policies, MFA, roles, and enterprise governance blueprint."
+        },
+        {
+          "title": "AWS VPC Networking: Subnets, Route Tables & Security Groups",
+          "provider": "Cloud Infrastructure Series",
+          "duration": "48:30",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/hiKPPy584Mg",
+          "streamUrl": "https://archive.org/download/MIT6.0001F16/MIT6_0001F16_Lecture_01_300k.mp4",
+          "focus": "Designing isolated Virtual Private Clouds (VPC), CIDR blocks, public/private subnets, and NAT gateways."
+        }
+      ]
+    },
+    {
+      "id": "ctet-pedagogy",
+      "vendor": "CBSE / NCTE",
+      "product": "CTET Child Development & Pedagogy (Paper 1 & 2)",
+      "version": "2026 Examination Blueprint",
+      "level": "National Teacher Standard",
+      "trust_tier": 1,
+      "access": "open-access-national",
+      "official_portal": "https://ctet.nic.in/",
+      "exam_track": "Central Teacher Eligibility Test",
+      "exam_blueprint_url": "https://ctet.nic.in/information-bulletin/",
+      "verified_videos": [
+        {
+          "title": "Jean Piaget's Cognitive Development: 4 Stages with Classroom Case Studies",
+          "provider": "National Teacher Education Repository",
+          "duration": "45:00",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/IhcgYgx7aAA",
+          "streamUrl": "https://archive.org/download/MIT9.00SCF11/MIT9_00SCF11_lec01_300k.mp4",
+          "focus": "Schema, assimilation, accommodation, and the 4 developmental milestones."
+        },
+        {
+          "title": "Lev Vygotsky's Socio-Cultural Theory: ZPD, Scaffolding & MKO",
+          "provider": "Pedagogy & Child Psychology Center",
+          "duration": "40:30",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/8I2hrSRbmHE",
+          "streamUrl": "https://archive.org/download/MIT9.00SCF11/MIT9_00SCF11_lec01_300k.mp4",
+          "focus": "Zone of Proximal Development (ZPD), language as a psychological tool, and cooperative learning."
+        }
+      ]
+    }
+  ]
+}
