@@ -1,0 +1,100 @@
+{
+  "version": "2.2.0",
+  "updated_at": "2026-11-27T00:00:00Z",
+  "exams": [
+    {
+      "id": "cau-201-defender",
+      "title": "CyberArk Certified Defender",
+      "exam_code": "CAU-201",
+      "domain": "Privileged Access Management",
+      "time_limit_minutes": 90,
+      "question_count": 65,
+      "passing_score_pct": 70,
+      "difficulty": "Professional",
+      "official_blueprint": "https://www.cyberark.com/services/certification/",
+      "objectives": [
+        {
+          "id": "OBJ-1",
+          "name": "Account & Safe Administration",
+          "weight_pct": 30
+        },
+        {
+          "id": "OBJ-2",
+          "name": "CPM Password Rotation & Policy Management",
+          "weight_pct": 35
+        },
+        {
+          "id": "OBJ-3",
+          "name": "PSM Session Isolation & Transparent Proxy",
+          "weight_pct": 25
+        },
+        {
+          "id": "OBJ-4",
+          "name": "PADR Heartbeat & Disaster Recovery",
+          "weight_pct": 10
+        }
+      ]
+    },
+    {
+      "id": "aws-saa-c03",
+      "title": "AWS Certified Solutions Architect Associate",
+      "exam_code": "SAA-C03",
+      "domain": "Cloud Solutions Architecture",
+      "time_limit_minutes": 130,
+      "question_count": 65,
+      "passing_score_pct": 72,
+      "difficulty": "Associate",
+      "official_blueprint": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+      "objectives": [
+        {
+          "id": "OBJ-1",
+          "name": "Design Secure Architectures",
+          "weight_pct": 30
+        },
+        {
+          "id": "OBJ-2",
+          "name": "Design Resilient Architectures",
+          "weight_pct": 26
+        },
+        {
+          "id": "OBJ-3",
+          "name": "Design High-Performing Architectures",
+          "weight_pct": 24
+        },
+        {
+          "id": "OBJ-4",
+          "name": "Design Cost-Optimized Architectures",
+          "weight_pct": 20
+        }
+      ]
+    },
+    {
+      "id": "ctet-paper-1",
+      "title": "CTET Paper 1 - Child Development & Pedagogy",
+      "exam_code": "CTET-P1",
+      "domain": "Teacher Education & Developmental Psychology",
+      "time_limit_minutes": 150,
+      "question_count": 150,
+      "passing_score_pct": 60,
+      "difficulty": "National Standard",
+      "official_blueprint": "https://ctet.nic.in/",
+      "objectives": [
+        {
+          "id": "OBJ-1",
+          "name": "Child Development (Primary School Child)",
+          "weight_pct": 30
+        },
+        {
+          "id": "OBJ-2",
+          "name": "Concept of Inclusive Education & Children with Special Needs",
+          "weight_pct": 20
+        },
+        {
+          "id": "OBJ-3",
+          "name": "Learning & Pedagogy (Piaget, Vygotsky, CCE)",
+          "weight_pct": 50
+        }
+      ]
+    }
+  ]
+}
