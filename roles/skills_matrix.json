@@ -1,0 +1,120 @@
+{
+  "version": "2.2.0",
+  "updated_at": "2026-11-27T00:00:00Z",
+  "roles": [
+    {
+      "id": "iam-pam-architect",
+      "title": "IAM / PAM Security Architect",
+      "domain": "Privileged Access & Identity Security",
+      "experience_years": "7 - 12 Years",
+      "skills_matrix": [
+        "CyberArk Core PAS (Vault, CPM, PVWA, PSM)",
+        "Privilege Cloud & Conjur Secrets Management",
+        "SAML / OIDC / OAuth2 Federation & Ping/Okta",
+        "Zero Trust Network Access & High Availability Failover",
+        "ISO 27001 / SEBI CSCRF Compliance & Audit Controls"
+      ],
+      "cert_path": [
+        {
+          "name": "CyberArk Certified Defender",
+          "code": "CAU-201",
+          "level": "Associate"
+        },
+        {
+          "name": "CyberArk Certified Sentry",
+          "code": "CAU-301",
+          "level": "Professional"
+        },
+        {
+          "name": "CISSP (Certified Information Systems Security Professional)",
+          "code": "CISSP",
+          "level": "Master"
+        }
+      ],
+      "salary_benchmarks_inr_lpa": {
+        "location": "India (Mumbai / Bangalore / Delhi NCR / Remote)",
+        "source": "Naukri & Glassdoor Enterprise Security Benchmark 2026",
+        "low": 24.0,
+        "median": 35.0,
+        "high": 48.0,
+        "currency": "INR LPA"
+      }
+    },
+    {
+      "id": "it-security-manager",
+      "title": "Manager / Senior Manager - IT Infrastructure & Security",
+      "domain": "Enterprise Security Governance & Operations",
+      "experience_years": "8 - 14 Years",
+      "skills_matrix": [
+        "Enterprise Security Architecture (Firewalls, EDR, PAM, CASB)",
+        "VAPT Remediation & Incident Response Management",
+        "Disaster Recovery (DR) Drills & RTO/RPO Enforcements",
+        "Vendor Management & Security Budgeting",
+        "Cross-Functional Team Leadership (8 - 25 Engineers)"
+      ],
+      "cert_path": [
+        {
+          "name": "CISM (Certified Information Security Manager)",
+          "code": "CISM",
+          "level": "Management"
+        },
+        {
+          "name": "Fortinet Certified Professional (FCP)",
+          "code": "NSE 4-7",
+          "level": "Network"
+        },
+        {
+          "name": "CRISC (Risk & Information Systems Control)",
+          "code": "CRISC",
+          "level": "Governance"
+        }
+      ],
+      "salary_benchmarks_inr_lpa": {
+        "location": "India (Mumbai / Bangalore / Delhi NCR)",
+        "source": "AmbitionBox / Industry Recruiter Index 2026",
+        "low": 28.0,
+        "median": 40.0,
+        "high": 55.0,
+        "currency": "INR LPA"
+      }
+    },
+    {
+      "id": "cloud-security-lead",
+      "title": "Cloud Security Lead / Architect",
+      "domain": "AWS / Azure Cloud Infrastructure Security",
+      "experience_years": "6 - 10 Years",
+      "skills_matrix": [
+        "AWS VPC, IAM, KMS, GuardDuty & Security Hub",
+        "Multi-AZ High Availability & Automated Failover",
+        "Infrastructure as Code (Terraform / CloudFormation)",
+        "Kubernetes & Container Security (Wazuh, Falco)",
+        "CIS Benchmarks & FinTech Cloud Compliance"
+      ],
+      "cert_path": [
+        {
+          "name": "AWS Certified Solutions Architect Associate",
+          "code": "SAA-C03",
+          "level": "Associate"
+        },
+        {
+          "name": "AWS Certified Security Specialty",
+          "code": "SCS-C02",
+          "level": "Specialty"
+        },
+        {
+          "name": "CCSP (Certified Cloud Security Professional)",
+          "code": "CCSP",
+          "level": "Master"
+        }
+      ],
+      "salary_benchmarks_inr_lpa": {
+        "location": "India (Tier-1 Metro / Remote)",
+        "source": "Payscale & Recruiter Benchmark 2026",
+        "low": 22.0,
+        "median": 32.0,
+        "high": 45.0,
+        "currency": "INR LPA"
+      }
+    }
+  ]
+}
